@@ -1,8 +1,8 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 
-    <html lang="pt-BR">
+<html lang="pt-BR">
 
-    <head>
+<head>
     
     <meta charset="UTF-8">
     
