@@ -1,9 +1,14 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
+    <!DOCTYPE html>
+
+    <html lang="pt-BR">
+
+    <head>
+    
     <meta charset="UTF-8">
+    
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>UBS - Classificação de Dados (Drag & Drop)</title>
+   
+    <title> UBS - Classificação de Dados (Drag & Drop)</title>
     <style>
         /* Regras Obrigatórias e Resets */
         * {
